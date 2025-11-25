@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UI Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: UI
+  m_TableCollectionNameGuidString: 78ca858119943584b955999065db1c91
+  m_Entries:
+  - m_Id: 62766702592
+    m_Key: INTER_COUNTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 837389479043072
+    m_Key: BONUS_RUN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 837554956918784
+    m_Key: BONUS_RADAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 837760821747712
+    m_Key: BONUS_JUMP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 837796813070336
+    m_Key: RESPAWN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 837830895984640
+    m_Key: SKINS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873909401935872
+    m_Key: TTR_MOVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 874122099286016
+    m_Key: TTR_JUMP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 874190214782976
+    m_Key: TTR_CAMERA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1218536809684992
+    m_Key: BEGIN_MSG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1218939190239232
+    m_Key: BEGIN_FIND
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1459572358766592
+    m_Key: CHOOS_LABU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6622437889269760
+    m_Key: 'TutorialShip/Tutorial/Labubu: 7/Text (TMP) (1)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6622721600380928
+    m_Key: 'TutorialShip/Tutorial/CheckPoints/CheckPoint: 1/Text (TMP) (1)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6624706722521088
+    m_Key: TutorialShip/Tutorial/Text (TMP) (1)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6627668748394496
+    m_Key: TutorialShip/Tutorial/sailing ship medium/Text_Walk
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 2292490705674960990
+  references:
+    version: 2
+    RefIds:
+    - rid: 2292490705674960990
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1751875647246

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: TutorialShip
+  m_EditorClassIdentifier: 
+  m_GroupName: TutorialShip
+  m_GUID: b817a00fc13ec2242aff1f73345fb15c
+  m_SerializeEntries:
+  - m_GUID: f7a46b66b2951f2459ebd6bdb9f8af23
+    m_Address: TutorialShip
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 20f1af048987f00408819333b27df11c, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 82603f643e258e4419129ba1a550f091, type: 2}
+    - {fileID: 11400000, guid: 74050a5f3c4011e47a1c3a74526b0c07, type: 2}

@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2196431674546963666
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3897413004720890049}
+  - component: {fileID: 4397986724977800632}
+  - component: {fileID: 8079434450800474745}
+  - component: {fileID: 8159570998399645629}
+  - component: {fileID: 8103809693110202303}
+  m_Layer: 0
+  m_Name: '[Boot] SceneScope'
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3897413004720890049
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2196431674546963666}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4397986724977800632
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2196431674546963666}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3fd1482e4a9dee141aecc5bcd0a4f0f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &8079434450800474745
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2196431674546963666}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc880c226330441dab2a7ca6f97cc08a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &8159570998399645629
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2196431674546963666}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de09b601999e491ca0a5a8e7b058b440, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _installers:
+  - rid: 5337780948008435857
+  - rid: 2292490642235588700
+  - rid: 2292491090459623590
+  references:
+    version: 2
+    RefIds:
+    - rid: 2292490642235588700
+      type: {class: AudioSourceInstaller, ns: Source.Scripts.Infrastructure.Services.Audio, asm: Assembly-CSharp}
+      data:
+        _audioPlayer: {fileID: 0}
+    - rid: 2292491090459623590
+      type: {class: GameSaveLoadInstaller, ns: Source.Scripts.Infrastructure.Services.SaveLoad, asm: Assembly-CSharp}
+      data:
+        _orderedSerializers:
+        - rid: 2292491090459623591
+    - rid: 2292491090459623591
+      type: {class: MetaDataServiceSerializer, ns: Source.Scripts.Gameplay.Meta.Data, asm: Assembly-CSharp}
+      data:
+        <SaveContext>k__BackingField: 0
+    - rid: 5337780948008435857
+      type: {class: UIRootInstaller, ns: Source.Scripts.UI, asm: Assembly-CSharp}
+      data:
+        _uiRoot: {fileID: 0}
+--- !u!114 &8103809693110202303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2196431674546963666}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d11290616a843898087c888ad675b80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _loadingOrder:
+  - rid: 2292491005066739823
+  - rid: 2292491090459623592
+  - rid: 2292491093629468763
+  references:
+    version: 2
+    RefIds:
+    - rid: 2292491005066739823
+      type: {class: ShowLoadingScreenStep, ns: Source.Scripts.UI.LoadingSteps, asm: Assembly-CSharp}
+      data:
+        <Off>k__BackingField: 0
+        <Description>k__BackingField: SHOW_LOAD
+        <Weight>k__BackingField: 0
+        _appearDuration: 0
+    - rid: 2292491090459623592
+      type: {class: LoadGameProgressStep, ns: Source.Scripts.Gameplay, asm: Assembly-CSharp}
+      data:
+        <Off>k__BackingField: 0
+        <Description>k__BackingField: LOAD_PROG
+        <Weight>k__BackingField: 0
+    - rid: 2292491093629468763
+      type: {class: LoadCurrentLevelStep, ns: Source.Scripts.Gameplay.Meta, asm: Assembly-CSharp}
+      data:
+        <Off>k__BackingField: 0
+        <Description>k__BackingField: LOAD_LEVEL
+        <Weight>k__BackingField: 1
+        _mode: 0

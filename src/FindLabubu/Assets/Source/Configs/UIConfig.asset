@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de97326744fa466b85ecfa955e77e5cb, type: 3}
+  m_Name: UIConfig
+  m_EditorClassIdentifier: 
+  _windowEntries:
+  - WindowReference:
+      m_AssetGUID: 2e082b89952bebb49b2cd8fd143ace28
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    TypeName: Source.Scripts.UI.Behaviours.Windows.Atlas.AtlasWindow, Assembly-CSharp,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - WindowReference:
+      m_AssetGUID: 382074143d19b964aa30e0ba4544109f
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 1
+    TypeName: Source.Scripts.UI.Behaviours.Windows.Settings.SettingsWindow, Assembly-CSharp,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - WindowReference:
+      m_AssetGUID: bd60b29e1e9605743bb64028c1f03cba
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 1
+    TypeName: Source.Scripts.UI.Behaviours.Windows.HUD.HUDWindow, Assembly-CSharp,
+      Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  _popupEntries:
+  - PopupReference:
+      m_AssetGUID: 3b579128c90eea5488b20586d1e5eec0
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    TypeName: Source.Scripts.UI.Behaviours.Popups.CollectedDialog.CollectedDialogPopup,
+      Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - PopupReference:
+      m_AssetGUID: 18dfce2efd6121547b2ba7130cd1d589
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    TypeName: Source.Scripts.UI.Behaviours.Popups.BeginningMessage.BeginningPopup,
+      Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null

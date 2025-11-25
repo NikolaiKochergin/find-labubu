@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Loading Steps_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: c9c13bccd4df50a4f8f0f30b5760f60d, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 26211957858304
+    m_Localized: Waiting...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38734622875648
+    m_Localized: Composing...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39632736608256
+    m_Localized: Unhudding...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46690399674368
+    m_Localized: Addr...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46992808992768
+    m_Localized: Local...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47189026922496
+    m_Localized: Scene...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47293884522496
+    m_Localized: Hudding...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47686643343360
+    m_Localized: Ysdking...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74854337339392
+    m_Localized: Contening...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 416427180810240
+    m_Localized: Reping...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873349247918080
+    m_Localized: Progressing...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10840277030789120
+    m_Localized: Level...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40344003659423744
+    m_Localized: Waving flags...
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,210 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: SharedAssets
+  m_EditorClassIdentifier: 
+  m_GroupName: SharedAssets
+  m_GUID: ce9c8b61ef2239e429653aee84223491
+  m_SerializeEntries:
+  - m_GUID: 0406db5a14f94604a8c57ccfbc9f3b46
+    m_Address: Packages/com.unity.render-pipelines.universal/Shaders/Particles/ParticlesUnlit.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ab74491ecd5e8a498cf5d6b1a3ffa0b
+    m_Address: Assets/Source/Audio/Sounds/Coin/bouncy_item.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2677ae9afc32da149b5c24e6ca8f28a8
+    m_Address: Assets/Source/Scenes/AttracionPark_Day/LightingData.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2cf71f17bd387e04d8d571c36471a6f6
+    m_Address: Assets/PLAYER TWO/Platformer Project/Examples/Materials/Models/Coin
+      Flat.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2d965b461a7a5184091873dc7eb17f4a
+    m_Address: Assets/PLAYER TWO/Platformer Project/Examples/Materials/Particles/Aura.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2e77b845c52b1f643be239af2fbdc7a1
+    m_Address: Assets/Source/Materials/CameraFacedImages/CheckBillboard.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 31321ba15b8f8eb4c954353edc038b1d
+    m_Address: Packages/com.unity.render-pipelines.universal/Runtime/Materials/Lit.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3625342a449601544b410357b8e7f201
+    m_Address: Assets/Epic Toon FX/Materials/Misc/Unsorted/confetti_AB.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e85a857a9940534bb291f98d453faa2
+    m_Address: Assets/Source/Materials/Ocean My.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 569914d551a815241975dfcd7b420672
+    m_Address: Assets/Source/Audio/Sounds/Coin/SFX_Player_Collect_Coin_1.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56a224e0a44be4848b08db1b22ef6d46
+    m_Address: Assets/PLAYER TWO/Platformer Project/Examples/Materials/Models/Checkpoint
+      Flat.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5ae3ef2fbfd08914b801537b2b8705c7
+    m_Address: Assets/Source/Materials/Skybox My.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6499342c3ae53104780ba528bc51f4df
+    m_Address: Assets/Epic Toon FX/Models/ETFX_AuraVertical.FBX
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 74f23ee987770be47ad9fe3b58052a9a
+    m_Address: Assets/Source/Audio/Theme/LABUBU_NO_VOICE.mp3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 75c822b01a637d547abc69e6f1f590b4
+    m_Address: Assets/Epic Toon FX/Textures/glow1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7d8d4b517df7cc34aa2a456886482388
+    m_Address: Assets/PLAYER TWO/Platformer Project/Examples/Textures/Particles/star.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82f7c05e618e5324d8b0eb4b2378dcac
+    m_Address: Assets/PLAYER TWO/Platformer Project/Examples/Models/checkpoint.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88a60b748fc178246951f3980b5f8690
+    m_Address: Assets/Source/Prefabs/Coins/Coin Collection Particle.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 933532a4fcc9baf4fa0491de14d08ed7
+    m_Address: Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 93ea19c7d0848ed47806cc339c1b1536
+    m_Address: Assets/Epic Toon FX/Textures/gradient_vertical.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9b36542c206f7b04c8e3b90ee84f6e13
+    m_Address: Assets/Source/Prefabs/Coins/Coin.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d5f3d715091cd34e97ba2941c6fb73f
+    m_Address: Assets/Epic Toon FX/Materials/Basics/gradient_vertical_ADD.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9eb479f5a4882b2448c5740a38a0cdc0
+    m_Address: Assets/Epic Toon FX/Materials/Basics/ring_nofade_ADD.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a2137a55bf1cfa0418d58e740b1999a1
+    m_Address: Assets/PLAYER TWO/Platformer Project/Examples/Textures/Models/checkpoint.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a36b73261830fa74fa767b1252331d52
+    m_Address: Assets/Source/Models/Arrow/Arrow.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a3c968a16e0937c45b68d324c2de775f
+    m_Address: Assets/Source/Materials/CameraFacedImages/billboard.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a4280d58393322842afb10bcbcfc2a83
+    m_Address: Assets/Epic Toon FX/Textures/ring.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad5a0efb332f06f448a53328f86baa5f
+    m_Address: Assets/Source/Scenes/AttracionPark_Day/ReflectionProbe-0.exr
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c191bbcd4d376b54b9d57e6a123f8bcc
+    m_Address: Assets/Epic Toon FX/Textures/cloud_2x2_hardshadow.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cfc8a8db9a78d7540944a57e62ba7899
+    m_Address: Assets/Source/Audio/UI/SFX_UI_Success_Achievement_Pop_1.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d386c5d9fb941e845b73fe6da5491ef2
+    m_Address: Assets/Epic Toon FX/Materials/Basics/cloud_2x2_default_AB.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dee88e0f503f1024b968e6681468d907
+    m_Address: Assets/Source/Audio/UI/SFX_Player_Collect_Bright_2.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e32cae2a5bbfb41888ef2ba8391ab87d
+    m_Address: Assets/FlatKit/Shaders/GradientSkybox/GradientSkybox.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e653836c30661fe419b8992e230ca189
+    m_Address: Assets/Epic Toon FX/Materials/Basics/glow1_ADD.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e9f5a5df402247b41a6304cb01679406
+    m_Address: Assets/Source/Models/Arrow/Arrow.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f80ee76898a4e4c40b4362f31057b793
+    m_Address: Assets/FlatKit/PresetsShared/Materials/SmoothRim01__StylSurf_None_Rim.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc889383b2da2db439ea6a25ba1b4f9b
+    m_Address: Assets/Epic Toon FX/Textures/confetti.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 20f1af048987f00408819333b27df11c, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 031747bf18af4db4ca609a91d83b7d7f, type: 2}
+    - {fileID: 11400000, guid: bf2553dad3548bc4dbba602d46eb8896, type: 2}

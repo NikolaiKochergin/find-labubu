@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1bea13ace8b4a4793a10172b3aee83b, type: 3}
+  m_Name: LabubuDatabase
+  m_EditorClassIdentifier: 
+  _labubuConfigs:
+  - <NameId>k__BackingField: 1
+    <Icon>k__BackingField: {fileID: 21300000, guid: feb1d2480b1aa914c941dd7f0f1cb38d, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: 3bf9099038654bc458b2bd3e1b1caf06
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    <Description>k__BackingField: LABUBU_UNLOCK
+  - <NameId>k__BackingField: 2
+    <Icon>k__BackingField: {fileID: 21300000, guid: fcbeb3447250f9b40bf2b1f5040b0bb8, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: caa4aca2ccfb1d3448509961de212f73
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    <Description>k__BackingField: LABUBU_UNLOCK
+  - <NameId>k__BackingField: 3
+    <Icon>k__BackingField: {fileID: 21300000, guid: aac564334d4092a4c9553e5c14819f4e, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: c369d99256367d44cb4dadd311ea9020
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    <Description>k__BackingField: LABUBU_UNLOCK
+  - <NameId>k__BackingField: 4
+    <Icon>k__BackingField: {fileID: 21300000, guid: 5855edd2078fe4542b2b043fdd1368c8, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: 069b25a5ada61ed41b0ee00fd6f3e868
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    <Description>k__BackingField: LABUBU_UNLOCK
+  - <NameId>k__BackingField: 5
+    <Icon>k__BackingField: {fileID: 21300000, guid: d4fba969a08fca04fb45f56cc04f1921, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: 2684d5c60c4711d4e9600e8f5c1fd226
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 1
+    <Description>k__BackingField: LABUBU_UNLOCK
+  - <NameId>k__BackingField: 6
+    <Icon>k__BackingField: {fileID: 21300000, guid: 7c05fc4e146aa284aac043f6e56a263a, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: fbe6e8542048fd8498fd653642c67f51
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 1
+    <Description>k__BackingField: LABUBU_UNLOCK
+  - <NameId>k__BackingField: 7
+    <Icon>k__BackingField: {fileID: 21300000, guid: 3317ae0383c30b845bf89757469a6ce8, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: 6ea15ad6a06720545a7222f43608f029
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 1
+    <Description>k__BackingField: LABUBU_UNLOCK
+  - <NameId>k__BackingField: 8
+    <Icon>k__BackingField: {fileID: 21300000, guid: d03e553950b72ee4aaf8e8934a9cbc18, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: 2dc186f5eb1ea364ca3fa1a2f4170bc3
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 1
+    <Description>k__BackingField: LABUBU_UNLOCK
+  - <NameId>k__BackingField: 9
+    <Icon>k__BackingField: {fileID: 21300000, guid: 4700a1b9d6d8b8d4593b16c79387ded2, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: c379a4c6e3dfef54ea4cf41054205436
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 1
+    <Description>k__BackingField: LABUBU_UNLOCK
+  - <NameId>k__BackingField: 10
+    <Icon>k__BackingField: {fileID: 21300000, guid: 384b4a095b733a54fb9f9fb0e1659dcd, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: 07e4dd36f4ff70b4fb61066ee50a8d58
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 1
+    <Description>k__BackingField: LABUBU_UNLOCK
+  - <NameId>k__BackingField: 11
+    <Icon>k__BackingField: {fileID: 21300000, guid: 7375a4684209a5147b99f19018820b22, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: 4b478a94cbebfb54089072522c9bbc0c
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 1
+    <Description>k__BackingField: LABUBU_UNLOCK
+  - <NameId>k__BackingField: 12
+    <Icon>k__BackingField: {fileID: 21300000, guid: 0128f44fd0412a24fbf73b52de179e67, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: 754c826a3941d5548a0e052eca7f06f4
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 1
+    <Description>k__BackingField: LABUBU_UNLOCK
+  - <NameId>k__BackingField: 13
+    <Icon>k__BackingField: {fileID: 21300000, guid: d60d1b94185017248b0f60c996a230d9, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: 3ffc0a0e6d7f06a4f9c4da446cb0541a
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 1
+    <Description>k__BackingField: LABUBU_UNLOCK
+  - <NameId>k__BackingField: 14
+    <Icon>k__BackingField: {fileID: 21300000, guid: aae8ea09ea9b1d54a9f480baffed6ce6, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: edb498c45871d6f4d9c486f751b2f7e1
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 1
+    <Description>k__BackingField: LABUBU_UNLOCK
+  - <NameId>k__BackingField: 15
+    <Icon>k__BackingField: {fileID: 21300000, guid: 310f6e7255964734b916bcf586a18482, type: 3}
+    <Reference>k__BackingField:
+      m_AssetGUID: d3d9e10480e6bee429709fcf7a01fb12
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 1
+    <Description>k__BackingField: LABUBU_UNLOCK

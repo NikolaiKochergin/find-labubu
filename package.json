@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "game-dev-env": "npx @yandex-games/sdk-dev-proxy -p ./artifacts --dev-mode=true",
+    "game-prod-env": "npx @yandex-games/sdk-dev-proxy -p ./artifacts --app-id=442695"
+  }
+}

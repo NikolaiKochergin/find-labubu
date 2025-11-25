@@ -1,0 +1,13 @@
+src/FindLabubu/Assets/StarterAssets/ThirdPersonController/Character/Textures/*.tif filter=lfs diff=lfs merge=lfs -text
+src/FindLabubu/Assets/Plugins/Sirenix/Assemblies/Sirenix.OdinInspector.Editor.dll filter=lfs diff=lfs merge=lfs -text
+src/FindLabubu/Assets/ithappy/Furniture_Cute/Textures/*.png filter=lfs diff=lfs merge=lfs -text
+src/FindLabubu/Assets/Amusement_Park_1/*/*.png filter=lfs diff=lfs merge=lfs -text
+src/FindLabubu/Assets/Amusement_Park_1/*/*.hdr filter=lfs diff=lfs merge=lfs -text
+src/FindLabubu/Assets/Amusement_Park_1/*/*.unity filter=lfs diff=lfs merge=lfs -text
+src/FindLabubu/Assets/Amusement_Park_1/*/*.fbx filter=lfs diff=lfs merge=lfs -text
+src/FindLabubu/Assets/Source/Scenes/TutorialShip.unity filter=lfs diff=lfs merge=lfs -text
+src/FindLabubu/Assets/Layer?Lab/GUI?Pro-SuperCasual/ResourcesData/*/*.asset filter=lfs diff=lfs merge=lfs -text
+src/FindLabubu/Assets/TextMesh?Pro/Resources/*/*.asset filter=lfs diff=lfs merge=lfs -text
+src/FindLabubu/Assets/FlatKit/**/*.png filter=lfs diff=lfs merge=lfs -text
+src/FindLabubu/Assets/FlatKit/Demos/** filter=lfs diff=lfs merge=lfs -text
+src/FindLabubu/Assets/Source/Fonts/** filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: UI
+  m_EditorClassIdentifier: 
+  m_GroupName: UI
+  m_GUID: 101832b9e193205419b667813a2af4b6
+  m_SerializeEntries:
+  - m_GUID: 18dfce2efd6121547b2ba7130cd1d589
+    m_Address: Poup_Beginning Message
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2e082b89952bebb49b2cd8fd143ace28
+    m_Address: Window_Atlas
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 382074143d19b964aa30e0ba4544109f
+    m_Address: Windows_Settings
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3b579128c90eea5488b20586d1e5eec0
+    m_Address: Popup_DialogCollected
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5841b8d51e12542169bb2a4b8d957af3
+    m_Address: Assets/Layer Lab/GUI Pro-SuperCasual/ResourcesData/Sprites/Demo/Demo_Icon/Icon_Check03_l.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7137805b022d44869b12d93cb388c588
+    m_Address: Assets/Layer Lab/GUI Pro-SuperCasual/ResourcesData/Fonts/Cairo_Line_Black
+      SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 715855d65a80d4bd1afb15a96bcf5a78
+    m_Address: Assets/Layer Lab/GUI Pro-SuperCasual/ResourcesData/Fonts/Cairo SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd60b29e1e9605743bb64028c1f03cba
+    m_Address: Window_HUD
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d89eca03834b511438c16b2e7922d1a4
+    m_Address: UIInput
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fda584e5f7c12894189dd7d46695b70e
+    m_Address: Assets/Source/Audio/UI/SFX_Pop_Mouth_High_Sharp_1.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe393ace9b354375a9cb14cdbbc28be4
+    m_Address: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 20f1af048987f00408819333b27df11c, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 59663e737710a884eba840bbb749f4b5, type: 2}
+    - {fileID: 11400000, guid: 1809eed985df5d746b9e3860e3281fca, type: 2}

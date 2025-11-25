@@ -1,0 +1,176 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7047380278985896961
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 645106740799192042}
+  - component: {fileID: 691712555593818193}
+  - component: {fileID: 4052124386302775917}
+  - component: {fileID: -7744361961711505419}
+  m_Layer: 0
+  m_Name: ProjectScope
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &645106740799192042
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7047380278985896961}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &691712555593818193
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7047380278985896961}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 238ee66aa2bafad47bf60938e98aebca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &4052124386302775917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7047380278985896961}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de09b601999e491ca0a5a8e7b058b440, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _installers:
+  - rid: 5337781007857221953
+  - rid: 5337780711664124302
+  - rid: 5337780948008435932
+  - rid: 5337780988701048921
+  - rid: 5337780948008435835
+  - rid: 2292490642235588706
+  - rid: 5574800233195897178
+  - rid: 2292490642235588710
+  - rid: 2292490642235588693
+  - rid: 2292491090459623585
+  references:
+    version: 2
+    RefIds:
+    - rid: 2292490642235588693
+      type: {class: AudioInstaller, ns: Source.Scripts.Infrastructure.Services.Audio, asm: Assembly-CSharp}
+      data: 
+    - rid: 2292490642235588706
+      type: {class: AnalyticInstaller, ns: Source.Scripts.Infrastructure.Services.Analytics, asm: Assembly-CSharp}
+      data:
+        _analytics:
+        - rid: 2292490642235588708
+        - rid: 2292490642235588709
+    - rid: 2292490642235588708
+      type: {class: DebugAnalytic, ns: Source.Scripts.Infrastructure.Services.Analytics, asm: Assembly-CSharp}
+      data: 
+    - rid: 2292490642235588709
+      type: {class: YandexMetrikaAnalytic, ns: Source.Scripts.Infrastructure.Services.Analytics, asm: Assembly-CSharp}
+      data: 
+    - rid: 2292490642235588710
+      type: {class: AdsInstaller, ns: Source.Scripts.Infrastructure.Services.Ads, asm: Assembly-CSharp}
+      data: 
+    - rid: 2292491090459623585
+      type: {class: MetaDataServiceInstaller, ns: Source.Scripts.Gameplay.Meta, asm: Assembly-CSharp}
+      data: 
+    - rid: 5337780711664124302
+      type: {class: LoaderInstaller, ns: Source.Scripts.Infrastructure.Loading, asm: Assembly-CSharp}
+      data: 
+    - rid: 5337780948008435835
+      type: {class: UIInstaller, ns: Source.Scripts.UI, asm: Assembly-CSharp}
+      data:
+        _uiConfig: {fileID: 11400000, guid: ca7a26f788cff6f4982d9780f269c144, type: 2}
+    - rid: 5337780948008435932
+      type: {class: AssetManagementInstaller, ns: Source.Scripts.Infrastructure.AssetManagement, asm: Assembly-CSharp}
+      data: 
+    - rid: 5337780988701048921
+      type: {class: GameRepositoryInstaller, ns: Source.Scripts.Infrastructure.Services.SaveLoad, asm: Assembly-CSharp}
+      data: 
+    - rid: 5337781007857221953
+      type: {class: SceneContainerProviderInstaller, ns: Source.Scripts.Infrastructure.Services.Injection, asm: Assembly-CSharp}
+      data: 
+    - rid: 5574800233195897178
+      type: {class: RemoteConfigServiceInstaller, ns: Source.Scripts.Infrastructure.Services.RemoteConfiguration, asm: Assembly-CSharp}
+      data: 
+--- !u!114 &-7744361961711505419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7047380278985896961}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d11290616a843898087c888ad675b80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _loadingOrder:
+  - rid: 5337780948008436210
+  - rid: 5337780948008436208
+  - rid: 5337780948008436209
+  - rid: 5574800233195897177
+  - rid: 5337780988701048940
+  - rid: 5337780948008436211
+  references:
+    version: 2
+    RefIds:
+    - rid: 5337780948008436208
+      type: {class: InitializeAddressablesStep, ns: Source.Scripts.Infrastructure.AssetManagement, asm: Assembly-CSharp}
+      data:
+        <Off>k__BackingField: 0
+        <Description>k__BackingField: INIT_ADDR
+        <Weight>k__BackingField: 1
+    - rid: 5337780948008436209
+      type: {class: InitializeLocalizationStep, ns: Source.Scripts.Infrastructure.Services.Localization, asm: Assembly-CSharp}
+      data:
+        <Off>k__BackingField: 0
+        <Description>k__BackingField: INIT_LOC
+        <Weight>k__BackingField: 1
+    - rid: 5337780948008436210
+      type: {class: YandexSDKInitializeStep, ns: Source.Scripts.Infrastructure.Loading.Steps, asm: Assembly-CSharp}
+      data:
+        <Off>k__BackingField: 0
+        <Description>k__BackingField: INIT_YSDK
+        <Weight>k__BackingField: 1
+        _fakeDelay: 0
+    - rid: 5337780948008436211
+      type: {class: LoadSceneStep, ns: Source.Scripts.Infrastructure.Loading.Steps, asm: Assembly-CSharp}
+      data:
+        <Off>k__BackingField: 0
+        <Description>k__BackingField: LOAD_SCENE
+        <Weight>k__BackingField: 1
+        _scene: {fileID: 102900000, guid: 4a7ddabf3dbc41548bb8265d1262ceb7, type: 3}
+        _sceneName: Boot
+        _mode: 0
+    - rid: 5337780988701048940
+      type: {class: LoadRepositoryStateStep, ns: Source.Scripts.Infrastructure.Services.SaveLoad, asm: Assembly-CSharp}
+      data:
+        <Off>k__BackingField: 0
+        <Description>k__BackingField: LOAD_REP
+        <Weight>k__BackingField: 1
+    - rid: 5574800233195897177
+      type: {class: LoadRemoteConfigurationStep, ns: Source.Scripts.Infrastructure.Services.RemoteConfiguration, asm: Assembly-CSharp}
+      data:
+        <Off>k__BackingField: 0
+        <Description>k__BackingField: LOAD_REMOTE_CONFIGURATION
+        <Weight>k__BackingField: 1
